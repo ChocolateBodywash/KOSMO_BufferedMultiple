@@ -2,7 +2,7 @@
 
 ![](/IMG/IMG_9806.jpg)
 
-A KOSMO format of a dead simple Buffered Multiple circuit. This one is 25cm, perfect for smaller setups
+A KOSMO format of a dead simple Buffered Multiple circuit. This one is 2.5cm, perfect for smaller setups
 
 
 ---
